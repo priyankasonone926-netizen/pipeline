@@ -4,7 +4,7 @@ pipeline
   {
     label
     {
-      label "built-in"
+      label "slave-2"
       customWorkspace "/mnt/vel-app"
     }
   }
